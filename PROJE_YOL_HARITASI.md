@@ -15,7 +15,6 @@
 
 **Proje sahibinin durumu (ajan bunu bilmeli):**
 - Yazılım öğrencisi, ilk otomasyon projesi
-- Python'a derinlemesine hakim değil, akış seviyesinde takip etmek istiyor
 - Kod okumadan ne olup bittiğini anlayabilmek için, her aşamada **kod içermeyen, düz Türkçe bir açıklama yazısı** istiyor (bkz. Bölüm 2.10)
 - Süre: 4 hafta
 - Bütçe: 0 TL — sadece ücretsiz servisler kullanılacak
@@ -29,7 +28,7 @@ Bu bölüm ajanın uyması gereken kurallardır. İstisnasız geçerlidir.
 ### 2.1 Açıklama zorunluluğu
 - Her kod üretiminden sonra, teknik terim kullanmadan, en fazla 5 madde halinde ne yapıldığını açıkla.
 - Kod içine Türkçe yorum satırları ekle. Her fonksiyonun başında ne işe yaradığını 1 cümleyle yaz.
-- Proje sahibi Python'a hakim değil. "Nasıl olsa anlar" varsayımıyla açıklama atlanmaz.
+- "Nasıl olsa anlar" varsayımıyla açıklama atlanmaz.
 
 ### 2.2 Kapsam kontrolü
 - **MVP bitmeden yeni özellik eklenmez.** Sırayla ilerlenir.
@@ -1322,7 +1321,6 @@ Her yeni oturumda ajana şunu ver:
 ```
 Bu dosyayı oku: PROJE_YOL_HARITASI.md
 
-Ben Python'a hakim değilim, akış seviyesinde takip ediyorum.
 Şu an Hafta [X], Gün [Y] aşamasındayım.
 Tamamlanan görevler: Bölüm 11'deki YAPILANLAR kayıtlarına bak
 
